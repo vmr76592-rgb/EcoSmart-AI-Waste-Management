@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🌱 EcoSmart AI: Smart Waste Management & Logistics Platform
 
 An enterprise-grade, AI-driven Smart Waste Management and Fleet Logistics system featuring **OpenCV Computer Vision Classification**, **IoT Smart Bin Telemetry Grid**, **CVRP/TSP 2-Opt Vehicle Route Optimization**, and an **Agentic AI RAG Knowledge Assistant**.
@@ -101,3 +102,7 @@ $$d = 2r \arcsin\left(\sqrt{\sin^2\left(\frac{\Delta \phi}{2}\right) + \cos(\phi
 
 ### 2. Carbon Abatement Calculation
 $$\text{CO}_2 \text{ Saved (kg)} = (\Delta \text{Distance}_{\text{km}} \times \text{Fuel Rate}_{\text{L/km}} \times \text{Emission Factor}_{\text{kg CO}_2/\text{L}}) + \sum (\text{Mass}_i \times \text{LCA Factor}_i)$$
+=======
+# EcoSmart-AI-Waste-Management
+AI-powered waste management system that uses computer vision, IoT, route optimization, RAG, and sustainability analytics for smart and efficient waste management.  GitHub About section
+>>>>>>> a84e9259b67f79c261c9e2de2f9a42d958eafb78
