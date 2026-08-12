@@ -1,0 +1,30 @@
+[
+  {
+    "id": "msw-001",
+    "title": "Municipal Solid Waste (MSW) Source Segregation Rules",
+    "category": "Municipal Regulations",
+    "content": "All residential, commercial, and institutional establishments must segregate waste at source into three primary color-coded streams: Green for Biodegradable/Organic waste, Blue for Dry Recyclables (paper, plastic, glass, metal), and Red for Domestic Hazardous waste. Non-segregated waste is subject to non-collection penalties. Wet waste should be collected daily, while dry recyclables may be collected twice weekly.",
+    "keywords": ["segregation", "organic", "dry waste", "bins", "color code", "penalties", "collection schedule"]
+  },
+  {
+    "id": "msw-002",
+    "title": "Plastic Waste Management Protocols and Polymer Identification Codes (PIC)",
+    "category": "Plastics & Polymers",
+    "content": "Plastic waste must be sorted according to Resin Identification Codes: #1 PET (Polyethylene Terephthalate - beverage bottles), #2 HDPE (High-Density Polyethylene - milk jugs, detergent containers), #3 PVC (Pipes, vinyl), #4 LDPE (Plastic bags, film), #5 PP (Polypropylene - bottle caps, food containers), #6 PS (Polystyrene - styrofoam), #7 OTHER (Multi-layer laminates, polycarbonate). Single-use plastics under 120 microns are prohibited in municipal bins. Extended Producer Responsibility (EPR) targets require a minimum 70% post-consumer plastic recycling rate.",
+    "keywords": ["plastic", "PET", "HDPE", "LDPE", "PP", "polymers", "resin codes", "single-use", "EPR", "recycling"]
+  },
+  {
+    "id": "msw-003",
+    "title": "Organic Waste Composting and Biomethanation Standards",
+    "category": "Organic Waste",
+    "content": "Organic waste (food waste, fruit/vegetable scraps, garden waste) produces methane when dumped in landfills. Aerobic windrow composting or anaerobic biomethanation must be utilized within 24 hours of collection. Contamination by plastics must not exceed 0.5% by weight. Organic composting diverts approximately 0.85 kg of CO2 equivalent per kilogram of organic waste processed compared to open landfilling.",
+    "keywords": ["organic", "compost", "biomethanation", "food waste", "methane", "carbon offset", "aerobic"]
+  },
+  {
+    "id": "msw-004",
+    "title": "Recyclable Paper, Cardboard, Glass, and Metal Recovery",
+    "category": "Dry Recyclables",
+    "content": "Paper and cardboard must be kept dry and free from oil or grease contamination (greasy pizza boxes must be redirected to organic composting or general waste). Metals (aluminum cans, steel tins) offer 95% energy savings when recycled vs primary production. Glass bottles and jars are 100% recyclable infinitely without degradation and should be sorted by color (flint, amber, emerald).",
+    "keywords": ["paper", "cardboard", "aluminum", "glass", "metal", "recyclable", "energy savings"]
+  }
+]

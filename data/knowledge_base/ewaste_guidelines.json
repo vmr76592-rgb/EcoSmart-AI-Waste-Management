@@ -1,0 +1,16 @@
+[
+  {
+    "id": "ew-001",
+    "title": "Electronic Waste (E-Waste) Classification and Recovery Directive",
+    "category": "E-Waste Management",
+    "content": "E-Waste encompasses discarded electrical and electronic equipment including Printed Circuit Boards (PCBs), smartphones, cables, displays (LCD/OLED), CFL bulbs, and power supplies. PCBs contain valuable precious metals (Gold, Silver, Palladium, Copper) alongside toxic elements (Lead, Cadmium, Brominated Flame Retardants). Authorized PRO (Producer Responsibility Organization) dismantling centers utilize shredding, magnetic separation, and hydrometallurgical leaching for clean metal recovery without open burning.",
+    "keywords": ["e-waste", "circuit board", "PCB", "electronics", "gold recovery", "lead", "cadmium", "dismantling", "PRO"]
+  },
+  {
+    "id": "ew-002",
+    "title": "Cables, Chargers, and Peripheral Recycling Protocols",
+    "category": "E-Waste Management",
+    "content": "Copper cabling, transformers, and plastic-sheathed cords should be coiled and routed to mechanical wire strippers rather than burned. Burning PVC cables releases carcinogenic dioxins and furans. Certified recyclers mechanically granulate cords to separate copper pellets with 99.2% purity from PVC plastic flake.",
+    "keywords": ["cables", "chargers", "copper", "wire", "dioxins", "granulation", "electronics"]
+  }
+]

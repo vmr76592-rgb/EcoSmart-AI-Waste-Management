@@ -1,0 +1,16 @@
+[
+  {
+    "id": "circ-001",
+    "title": "Carbon Abatement & Material Conversion Factors",
+    "category": "Circular Economy Analytics",
+    "content": "Material Lifecycle Carbon Factors (kg CO2e saved per kg recycled):\n- Aluminum Cans: 9.13 kg CO2e saved/kg\n- Plastic (PET/HDPE): 1.45 kg CO2e saved/kg\n- Paper & Cardboard: 1.10 kg CO2e saved/kg\n- Glass Containers: 0.31 kg CO2e saved/kg\n- Organic Food Composting: 0.85 kg CO2e saved/kg (diverting methane generation)\n- E-Waste (Mixed Scrap): 3.20 kg CO2e saved/kg\nLandfill diversion rate target for smart cities is >= 85% by 2030.",
+    "keywords": ["carbon factor", "CO2e", "emissions", "aluminum", "plastic", "paper", "glass", "compost", "diversion rate", "LCA"]
+  },
+  {
+    "id": "circ-002",
+    "title": "Smart Fleet Routing Efficiency Metrics",
+    "category": "Fleet Optimization",
+    "content": "Dynamic waste collection routing based on IoT bin fill levels (>75%) reduces municipal truck fuel consumption by 28% to 42%, cuts engine idling emissions by 35%, and lowers collection truck maintenance wear. Standard heavy diesel collection trucks consume approximately 0.38 liters of diesel per kilometer, releasing 2.68 kg CO2 per liter burned.",
+    "keywords": ["diesel", "fleet routing", "fuel savings", "CO2 reduction", "IoT bins", "collection efficiency", "CVRP"]
+  }
+]

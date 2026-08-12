@@ -1,0 +1,23 @@
+[
+  {
+    "id": "haz-001",
+    "title": "Lithium-Ion Battery and Dry Cell Disposal SOP",
+    "category": "Hazardous & Chemical",
+    "content": "Lithium-ion batteries (from phones, laptops, power banks, EVs) pose severe thermal runaway and fire hazards. Never place batteries in standard dry or wet bins. Terminal ends must be taped with non-conductive electrical tape before deposition in dedicated fire-resistant yellow or red hazard containers. Damaged or swollen batteries must be isolated in sand-filled containment units immediately.",
+    "keywords": ["battery", "lithium-ion", "fire hazard", "thermal runaway", "tape terminals", "hazardous", "dry cell"]
+  },
+  {
+    "id": "haz-002",
+    "title": "Household Chemical, Paint, Solvent, and Pesticide Handling",
+    "category": "Hazardous & Chemical",
+    "content": "Leftover paints, aerosol cans, mineral spirits, engine oils, and pesticide containers contain toxic VOCs, heavy metals, and flammable hydrocarbons. Never pour chemicals into storm drains or mix different chemical wastes. Containers must remain tightly sealed in their original labeled vessels and transferred to Municipal Household Hazardous Waste (HHW) drop-off depots with secondary spill containment.",
+    "keywords": ["paint", "solvent", "chemical", "pesticide", "aerosol", "motor oil", "HHW", "toxic", "spill containment"]
+  },
+  {
+    "id": "haz-003",
+    "title": "Biomedical and Domestic Sanitary Waste Containment",
+    "category": "Biomedical & Sanitary",
+    "content": "Syringes, lancets, expired pharmaceuticals, sanitary pads, and adult diapers must be categorized as Domestic Sanitary / Bio-hazard waste. Sharps must be placed in puncture-proof translucent containers. Sanitary waste must be wrapped securely in leak-proof bags marked with red bio-hazard indicator symbols for high-temperature autoclave sterilization or specialized incineration.",
+    "keywords": ["biomedical", "syringes", "sharps", "pharmaceuticals", "sanitary waste", "autoclave", "incineration"]
+  }
+]
